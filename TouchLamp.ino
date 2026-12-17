@@ -2,10 +2,11 @@
 
 /*
  * CapitiveSense Library Demo Sketch
- * Paul Badger 2008
+ * Izzy Yanowitz 2026 based on a demo sketch from Paul Badger 2008
  * Uses a high value resistor e.g. 10M between send pin and receive pin
- * Resistor effects sensitivity, experiment with values, 50K - 50M. Larger resistor values yield larger sensor values.
- * Receive pin is the sensor pin - try different amounts of foil/metal on this pin
+ * Resistor effects sensitivity, experiment with values, 50K - 50M. 
+ * Larger resistor values yield larger sensor values.
+ * Receive pin is the sensor pin
  */
 
 
@@ -45,12 +46,6 @@ void loop()
     if (total < touchThreshold && isTouched) {
         isTouched = false;
     }
-
-
-
-
-    
-    
     
 
     delay(10);                             // arbitrary delay to limit data to serial port 
